@@ -1,1 +1,2 @@
-Welcome to the Tech-Journal-SEC-335-01 wiki!
+# Week 1
+* [[Passive Recon & Tool Usage]]
