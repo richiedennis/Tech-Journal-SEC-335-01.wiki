@@ -1,8 +1,15 @@
-Deliverable 9.  Tech Journal - Technical
-Document all of this work in a host-discovery section of your tech-journal.  Make sure that the commands are appropriately formatted as bash and that any source code is included and referenced in the journal.  Here's an example of that in markdown.  Provide link(s) to this content.
-
+## Bash
+* Ping ip's in the range of 10.0.5.2 - 10.0.5.50 and outputs the list of ip addresses to sweep.txt
 ```bash
-echo helloworld
+for i in $(seq 2 50); do ping 10.0.5.$i -c1 & done | grep -o "from 10.0.5.*" | grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' > sweep.txt
 ```
-
+* Fping ip's in the range of 10.0.5.2 - 10.0.5.50 and outputs the list of ip addresses to sweep.txt
+```bash
+fping -g -a -q 10.0.5.0/24 > sweep.txt
+```
+* Conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep.txt
+```bash
+sudo nmap -sn 10.0.5.2-50 | grep -o "10.0.5.*" > sweep.txt
+```
+## Reflection
 Deliverable 10. Tech Journal - Reflections on this Module within a dated entry in your technical journal.  Provide link(s) to this content
