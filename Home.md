@@ -3,3 +3,5 @@
 # Week 2
 * [[Host Discovery]]
 * [[NMAP]]
+# Week 2
+* [[DNS Enumeration]]
