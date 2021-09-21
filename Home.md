@@ -3,5 +3,7 @@
 # Week 2
 * [[Host Discovery]]
 * [[NMAP]]
-# Week 2
+# Week 3
 * [[DNS Enumeration]]
+# Week 4
+* [[Exploiting Cupcake]]
