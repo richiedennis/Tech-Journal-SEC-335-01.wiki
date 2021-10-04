@@ -7,3 +7,5 @@
 * [[DNS Enumeration]]
 # Week 4
 * [[Exploiting Cupcake]]
+# Week 5
+* [[Password Guessing]]
