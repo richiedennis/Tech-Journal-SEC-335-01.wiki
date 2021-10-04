@@ -1,8 +1,10 @@
 # Password Cracking
-Notes on using CEWL
-Notes on using rsmanglier with parameters
-make note of any issues and how they were resolved
-Notes on medusa, hydra, ncrack - whatever you used
+
+Rsmangler syntax used:
+``
+
+Medusa syntax used:
+``
 
 # Reflection
 Are your own passwords guessable?
