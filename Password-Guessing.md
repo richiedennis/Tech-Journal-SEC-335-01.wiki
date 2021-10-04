@@ -2,7 +2,7 @@
 
 Rsmangler syntax used:
 
-``
+`rsmangler --file adampassssh.txt -m 9 -x 12 -u -l -s -e -i -p -u -a > adamsshpass2.txt`
 
 Medusa syntax used:
 
