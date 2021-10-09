@@ -14,3 +14,4 @@ the use of unshadow: the unshadow command will combine the /etc/passwd and /etc/
 * [cracking with hashcat](https://cryptokait.com/2020/02/24/password-cracking-with-hashcat/)
 
 # Reflection
+Personally, I had a lot of difficulty cracking with john. I was getting an error, I am not sure if it was a syntax error or a problem with one of the files, but I spent the better part of 3 hours trying to figure out the solution to the error. So for me, because of this, I found John the Ripper not very user-friendly and the lab wasn't very enjoyable for me. I wish there was a bit more help with how to use John explained in the lab. However, I did learn about lot more about hashes and salts this week as well as how to interpret the /etc/shadow file. 
