@@ -9,3 +9,5 @@
 * [[Exploiting Cupcake]]
 # Week 5
 * [[Password Guessing]]
+# Week 6
+* [[Password Cracking]]
