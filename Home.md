@@ -11,3 +11,5 @@
 * [[Password Guessing]]
 # Week 6
 * [[Password Cracking]]
+# Week 7
+* [[Exploring Pippen]]
