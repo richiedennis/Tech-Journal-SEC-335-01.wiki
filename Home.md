@@ -13,3 +13,5 @@
 * [[Password Cracking]]
 # Week 7
 * [[Exploring Pippen]]
+# Week 8
+* [[Weevely]]
