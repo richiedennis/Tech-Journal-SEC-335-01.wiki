@@ -14,3 +14,5 @@
 * [[Exploring Pippen]]
 # Week 8
 * [[Weevely]]
+# Week 9
+* [[Exploiting Gloin]]
