@@ -16,3 +16,5 @@
 * [[Weevely]]
 # Week 9
 * [[Exploiting Gloin]]
+# Week 10
+* [[SUID/WW Hunting Techniques]]
