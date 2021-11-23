@@ -20,3 +20,5 @@
 * [[SUID/WW Hunting Techniques]]
 # Week 11
 * [[Exploiting Nancurinir]]
+# Week 12
+* [[The Metasploit Framework]]
